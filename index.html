@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GastroBoard – Events, Rezepte und Einkauf für Profiküchen</title>
+<meta name="description" content="GastroBoard verbindet Events, Rezepte, Einkauf und Küchenalltag in einer App für Profiküchen und Catering. Für das ganze Team auf iPhone und iPad.">
+<link rel="canonical" href="https://gastroboard.net/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="GastroBoard">
+<meta property="og:title" content="GastroBoard – Events, Rezepte und Einkauf für Profiküchen">
+<meta property="og:description" content="Jeder Bon an der Schiene. Jede Info in der App.">
+<meta name="theme-color" content="#F1F3F5">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="top" id="top">
+  <a class="mark" href="/" aria-label="GastroBoard, Startseite">
+    <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="224" fill="#1A1D21"/><path d="M752 300v-16q0-52-52-52H324q-52 0-52 52v456q0 52 52 52h376q52 0 52-52V520" fill="none" stroke="#F1F3F5" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/><rect x="512" y="476" width="284" height="88" rx="44" fill="#FF5B1F"/></svg>
+    <span>GastroBoard</span>
+  </a>
+  <nav aria-label="Abschnitte">
+    <a href="#events">Events</a>
+    <a href="#kueche">Küche</a>
+    <a href="#einkauf">Einkauf</a>
+    <a href="#team">Team</a>
+    <a href="#app">Ansichten</a>
+  </nav>
+  <a class="btn btn-sm" href="#zugang">Frühzugang</a>
+</header>
+
+<main id="main">
+
+<!-- Pass: Headline und Bonschiene -->
+<section class="pass" aria-labelledby="pass-title">
+  <div class="pass-head">
+    <h1 id="pass-title" class="display">Jeder Bon an der <br class="br">Schiene. Jede Info <br class="br">in der App.</h1>
+    <div class="pass-side">
+      <p>GastroBoard verbindet Events, Rezepte, Einkauf und Küchenalltag in einer App. Für Profiküchen und Catering, für das ganze Team auf iPhone und iPad.</p>
+      <div class="actions">
+        <a class="btn" href="#zugang">Frühzugang anfragen</a>
+        <span class="store-soon">Bald im App Store</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="rail-wrap">
+    <div class="rail" aria-hidden="true"></div>
+    <ol class="bons" aria-label="Beispiele aus der App">
+      <li class="bon bon-hot">
+        <p class="bon-tag">Event · heute</p>
+        <p class="bon-title">Hochzeit Schneider &amp; Albrecht</p>
+        <dl class="rows">
+          <div><dt>18:30 Vorspeise</dt><dd>85</dd></div>
+          <div><dt>20:00 Hauptgang</dt><dd>85</dd></div>
+          <div><dt>21:30 Dessert</dt><dd>85</dd></div>
+        </dl>
+      </li>
+      <li class="bon">
+        <p class="bon-tag">Produktion · morgen</p>
+        <p class="bon-title">Was zu kochen ist</p>
+        <dl class="rows">
+          <div><dt>Rinderschulter</dt><dd>23,8 kg</dd></div>
+          <div><dt>Hokkaido-Kürbis</dt><dd>18 kg</dd></div>
+          <div><dt>Sahne</dt><dd>14 l</dd></div>
+        </dl>
+      </li>
+      <li class="bon">
+        <p class="bon-tag">HACCP · 08:00</p>
+        <p class="bon-title">Kühlhaus 1</p>
+        <dl class="rows">
+          <div><dt>Soll 0 bis 4&nbsp;°C</dt><dd class="ok">2,8&nbsp;°C</dd></div>
+          <div><dt>Tiefkühlung</dt><dd class="ok">−20,5&nbsp;°C</dd></div>
+          <div><dt>Kühlhaus 2</dt><dd class="ok">1,2&nbsp;°C</dd></div>
+        </dl>
+      </li>
+      <li class="bon">
+        <p class="bon-tag">Packliste · Hochzeit</p>
+        <p class="bon-title">13 von 18 verladen</p>
+        <dl class="rows">
+          <div><dt>Chafing Dishes</dt><dd class="ok">12</dd></div>
+          <div><dt>Thermoporter</dt><dd class="ok">6</dd></div>
+          <div><dt>Gasbrenner</dt><dd class="open">offen</dd></div>
+        </dl>
+      </li>
+      <li class="bon">
+        <p class="bon-tag">Bestellung · erhalten</p>
+        <p class="bon-title">Metzgerei Hoffmann</p>
+        <dl class="rows">
+          <div><dt>Rinderschulter</dt><dd>17 kg</dd></div>
+          <div><dt>Kalbsknochen</dt><dd>8 kg</dd></div>
+          <div><dt>Schnitzel</dt><dd>1,2 kg</dd></div>
+        </dl>
+      </li>
+    </ol>
+  </div>
+  <p class="demo-note">Beispieldaten aus der Demo-Küche „Gasthaus Lindenhof“.</p>
+</section>
+
+<!-- Import -->
+<section class="band" id="events" aria-labelledby="import-title">
+  <div class="split">
+    <div class="copy">
+      <h2 id="import-title" class="h2">Aus dem Eventblatt wird ein Ablauf.</h2>
+      <p>Das Eventblatt vom Kunden kommt als PDF, Word, Excel oder Foto. GastroBoard liest Name, Datum, Gäste, Menü mit Servierzeiten, Getränke, Ablauf und Packliste heraus. Du prüfst die Vorschau, korrigierst, was fehlt, und legst das Event mit einem Tipp an.</p>
+      <p>Ändert sich die Gästezahl, rechnet die App die Portionen nach und sagt dir, was beim Einkauf noch fehlt.</p>
+    </div>
+    <div class="import" aria-label="Beispiel: Eventblatt und erkanntes Event">
+      <figure class="sheet">
+        <p class="sheet-h">Hochzeit Schneider &amp; Albrecht</p>
+        <p class="sheet-l"><span>Datum</span> Samstag, 6. Dezember</p>
+        <p class="sheet-l"><span>Gäste</span> 85 Erwachsene, 6 Kinder</p>
+        <p class="sheet-l"><span>Ort</span> Festscheune am Gutshof, Naunhof</p>
+        <p class="sheet-s">Menü</p>
+        <p class="sheet-l">18:30 Gebeizter Lachs, Senf-Dill-Sauce</p>
+        <p class="sheet-l">19:15 Kürbiscremesuppe mit Kernöl</p>
+        <p class="sheet-l">20:00 Rinderschmorbraten oder Zander</p>
+        <p class="sheet-l">21:30 Crème brûlée</p>
+        <p class="sheet-s">Ausstattung</p>
+        <p class="sheet-l">12 Chafing Dishes, 2 Wärmeschränke, 40 GN 1/1 …</p>
+        <span class="scan" aria-hidden="true"></span>
+      </figure>
+      <svg class="arrow" viewBox="0 0 80 40" aria-hidden="true"><path d="M4 20h64M54 8l14 12-14 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="hang stack-hang"><div class="rail rail-seg" aria-hidden="true"></div><div class="stack">
+        <div class="bon bon-sm"><p class="bon-tag">Menü</p><dl class="rows"><div><dt>Vorspeise, Suppe</dt><dd>2</dd></div><div><dt>Hauptgang</dt><dd>5</dd></div><div><dt>Getränke, Hinweise</dt><dd>8</dd></div></dl></div>
+        <div class="bon bon-sm"><p class="bon-tag">Ablauf</p><dl class="rows"><div><dt>10:00 bis 01:00</dt><dd>12 Punkte</dd></div></dl></div>
+        <div class="bon bon-sm"><p class="bon-tag">Packliste</p><dl class="rows"><div><dt>5 Bereiche</dt><dd>18 Teile</dd></div></dl></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Eventtag live -->
+<section class="night" aria-labelledby="live-title">
+  <div class="board">
+    <div class="copy board-copy">
+      <h2 id="live-title" class="h2">Am Eventtag weiß jeder, was als Nächstes kommt.</h2>
+      <p>Der Event-Tag-Modus zeigt den laufenden Punkt groß, mit Countdown zum nächsten. Gerichte und Allergene pro Gang stehen darunter, abgehakt wird direkt am Gerät. Das Display bleibt an, auch wenn niemand tippt.</p>
+      <p>Unterwegs ohne Netz? Die nächsten Events sind auf dem Gerät gespeichert.</p>
+    </div>
+    <div class="live" aria-live="off">
+      <p class="live-k"><span class="dot" aria-hidden="true"></span>Jetzt · Hochzeit Schneider &amp; Albrecht</p>
+      <p class="live-time" id="liveTime">13:30</p>
+      <p class="live-what" id="liveWhat">Briefing Küche und Service</p>
+      <p class="live-cd">Nächster Punkt in <b id="liveCd">00:42</b></p>
+      <ol class="live-next" id="liveNext">
+        <li><b>14:30</b>Sektempfang</li>
+        <li><b>16:00</b>Torte annehmen</li>
+        <li><b>18:30</b>Vorspeise · 85 Port.</li>
+      </ol>
+      <p class="live-note">Läuft mit deiner Uhrzeit, Ablauf aus der Demo-Küche.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Küche: Rezepte -->
+<section class="band" id="kueche" aria-labelledby="rezept-title">
+  <div class="split split-flip">
+    <div class="copy">
+      <h2 id="rezept-title" class="h2">Ein Rezept, jede Menge.</h2>
+      <p>Zutaten, Zubereitung, Foto und Allergene nach dem deutschen Deklarationsschlüssel stehen an einem Ort. Die Portionen stellst du am Rezept ein, die Mengen rechnen mit.</p>
+      <p>Für die nächsten Events zeigt die Produktion, was heute, morgen oder in der Woche zu kochen ist, auf die Gästezahl hochgerechnet. Rezepte aus PDF oder Foto liest die App ein.</p>
+    </div>
+    <div class="recipe hang"><div class="rail rail-seg" aria-hidden="true"></div>
+      <div class="bon bon-wide">
+        <p class="bon-tag">Rezept · Dessert</p>
+        <p class="bon-title">Crème brûlée mit Tahiti-Vanille</p>
+        <label class="portions" for="port">
+          <span>Portionen</span>
+          <output id="portOut" for="port">12</output>
+        </label>
+        <input type="range" id="port" min="12" max="240" step="12" value="12" aria-describedby="portHint">
+        <dl class="rows" id="recipeRows">
+          <div><dt>Sahne</dt><dd data-base="1000" data-unit="ml">1.000 ml</dd></div>
+          <div><dt>Eigelb</dt><dd data-base="240" data-unit="g">240 g</dd></div>
+          <div><dt>Zucker</dt><dd data-base="180" data-unit="g">180 g</dd></div>
+          <div><dt>Vanilleschoten</dt><dd data-base="2" data-unit="Stk">2 Stk</dd></div>
+          <div><dt>Brauner Zucker</dt><dd data-base="60" data-unit="g">60 g</dd></div>
+        </dl>
+        <p class="allergens"><span><b>f</b> Eier</span><span><b>g</b> Milch</span></p>
+        <p class="hint" id="portHint">Regler verschieben, die Mengen rechnen mit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Einkauf -->
+<section class="band band-alt" id="einkauf" aria-labelledby="einkauf-title">
+  <div class="wide">
+    <div class="copy wide-copy">
+      <h2 id="einkauf-title" class="h2">Elf Eier, nicht dreimal Eier.</h2>
+      <p>Aus dem Menü eines Events oder einem einzelnen Rezept wird eine Bestellung. Gleiche Zutaten fasst GastroBoard zusammen, Lieferanten und ihre Preise sind hinterlegt. Die Bestellung geht als PDF raus, beim Wareneingang wird abgehakt.</p>
+      <p>Das Lager warnt vor ablaufender Ware, die Inventur zeigt Soll, Ist und Differenz sofort.</p>
+    </div>
+    <div class="merge hang" aria-label="Beispiel: drei Rezepte werden zu einer Bestellposition"><div class="rail rail-full" aria-hidden="true"></div>
+      <div class="merge-in">
+        <div class="bon bon-xs"><p class="bon-tag">Crème brûlée</p><p class="bon-line">Eier <b>4</b></p></div>
+        <div class="bon bon-xs"><p class="bon-tag">Schokoladenmousse</p><p class="bon-line">Eier <b>4</b></p></div>
+        <div class="bon bon-xs"><p class="bon-tag">Kaiserschmarrn</p><p class="bon-line">Eier <b>3</b></p></div>
+      </div>
+      <svg class="arrow merge-arrow" viewBox="0 0 80 40" aria-hidden="true"><path d="M4 20h64M54 8l14 12-14 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="bon bon-order">
+        <p class="bon-tag">Bestellung · Gastro-Großhandel Mitte</p>
+        <dl class="rows">
+          <div><dt>Eier</dt><dd><b>11</b> Stk</dd></div>
+          <div><dt>Sahne 30 %</dt><dd>4,5 l</dd></div>
+          <div><dt>Zartbitterkuvertüre</dt><dd>0,4 kg</dd></div>
+          <div><dt>Weizenmehl 405</dt><dd>3,2 kg</dd></div>
+        </dl>
+        <p class="bon-foot">Benötigt bis Freitag</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HACCP -->
+<section class="band" aria-labelledby="haccp-title">
+  <div class="haccp">
+    <div class="copy">
+      <h2 id="haccp-title" class="h2">HACCP ohne Klemmbrett.</h2>
+      <p>Temperaturen, Wareneingang und Reinigung werden am Handy erfasst. Liegt ein Wert außerhalb des Soll-Bereichs, fragt die App nach der Maßnahme. Das Protokoll gibt es als Export für die Lebensmittelkontrolle.</p>
+    </div>
+    <div class="hang"><div class="rail rail-seg" aria-hidden="true"></div><div class="bon bon-log">
+      <p class="bon-tag">Temperaturprotokoll · Kühlhaus 1 · Soll 0 bis 4&nbsp;°C</p>
+      <table>
+        <thead><tr><th scope="col">Zeit</th><th scope="col">Wert</th><th scope="col">Von</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+          <tr><td>Mo 08:00</td><td>2,6&nbsp;°C</td><td>Lena V.</td><td><span class="st ok">in Ordnung</span></td></tr>
+          <tr><td>Di 08:00</td><td>3,0&nbsp;°C</td><td>Tobias H.</td><td><span class="st ok">in Ordnung</span></td></tr>
+          <tr class="dev"><td>Di 15:00</td><td>6,4&nbsp;°C</td><td>Tobias H.</td><td><span class="st bad">Abweichung</span></td></tr>
+          <tr class="note"><td></td><td colspan="3">Tür war nach der Anlieferung offen. Geschlossen, nach 30 Min. nachgemessen: 3,1&nbsp;°C.</td></tr>
+          <tr><td>Mi 08:00</td><td>2,8&nbsp;°C</td><td>Markus B.</td><td><span class="st ok">in Ordnung</span></td></tr>
+        </tbody>
+      </table>
+    </div></div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="band band-alt" id="team" aria-labelledby="team-title">
+  <div class="split">
+    <div class="copy">
+      <h2 id="team-title" class="h2">Die ganze Brigade, ein Code.</h2>
+      <p>Der Chef legt die Küche an und teilt einen Einladungscode. Wer ihn eingibt, ist im Team. Rollen bestimmen, was jeder sieht: Köche sehen die Events, denen sie zugeteilt sind, und die Bereiche, die der Chef freigibt.</p>
+      <p>Offene Aufgaben der Vorschicht erscheinen beim ersten Öffnen am Tag als Übergabe.</p>
+    </div>
+    <div class="team">
+      <div class="code" aria-label="Beispiel-Einladungscode">
+        <p class="bon-tag">Einladungscode</p>
+        <p class="code-v">LINDEN26</p>
+      </div>
+      <ul class="roles">
+        <li><b>Chef</b><span>plant Events, Einkauf und Team, sieht alles</span></li>
+        <li><b>Sous-Chef</b><span>führt Küche und Produktion, vergibt Aufgaben</span></li>
+        <li><b>Koch</b><span>Rezepte, Ablauf und Aufgaben für die eigene Schicht</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- App-Ansichten -->
+<section class="showcase" id="app" aria-labelledby="app-title">
+  <div class="showcase-head">
+    <h2 id="app-title" class="h2">So sieht es in der App aus.</h2>
+    <p>Sechs Ansichten direkt aus der App, gefüllt mit Beispieldaten eines Gasthofs zwischen Hochzeit und Firmenjubiläum.</p>
+  </div>
+  <div class="shelf" tabindex="0" aria-label="App-Ansichten, seitlich scrollbar auf kleinen Bildschirmen">
+    <figure class="shot"><div class="device"><img src="/assets/screens/heute.webp" alt="Startseite „Heute“: Hochzeit mit 85 Gästen, Sektempfang in 40 Minuten, Produktion und HACCP" width="840" height="1821" loading="lazy" decoding="async"></div><figcaption><b>Heute</b><span>Was jetzt läuft und was heute ansteht.</span></figcaption></figure>
+    <figure class="shot"><div class="device"><img src="/assets/screens/eventtag.webp" alt="Event-Tag-Modus: als Nächstes um 10:00 Aufbau Festscheune, darunter der Ablauf des Tages" width="840" height="1821" loading="lazy" decoding="async"></div><figcaption><b>Event-Tag-Modus</b><span>Als Nächstes, groß lesbar am Pass.</span></figcaption></figure>
+    <figure class="shot"><div class="device"><img src="/assets/screens/menue.webp" alt="Menü eines Firmenjubiläums mit 120 Gästen, Gänge mit Uhrzeiten und Portionen" width="840" height="1821" loading="lazy" decoding="async"></div><figcaption><b>Event-Menü</b><span>Gänge mit Uhrzeit und Portionen.</span></figcaption></figure>
+    <figure class="shot"><div class="device"><img src="/assets/screens/rezepte.webp" alt="Rezeptübersicht nach Beilage, Dessert und Hauptgang, jedes Rezept mit Foto" width="840" height="1821" loading="lazy" decoding="async"></div><figcaption><b>Rezepte</b><span>Mit Foto, Portionen und Allergenen.</span></figcaption></figure>
+    <figure class="shot"><div class="device"><img src="/assets/screens/produktion.webp" alt="Produktion für drei Tage: Burrata für 120 Gäste mit allen Zutatenmengen" width="840" height="1821" loading="lazy" decoding="async"></div><figcaption><b>Produktion</b><span>Mengen für die nächsten Tage, hochgerechnet.</span></figcaption></figure>
+    <figure class="shot"><div class="device"><img src="/assets/screens/haccp.webp" alt="HACCP-Wareneingang: drei Lieferungen in Ordnung, eine wegen 9,5 °C zurückgewiesen" width="840" height="1821" loading="lazy" decoding="async"></div><figcaption><b>HACCP</b><span>Wareneingang mit Temperatur und Abweichung.</span></figcaption></figure>
+  </div>
+  <p class="swipe">Seitlich wischen für alle sechs Ansichten.</p>
+</section>
+
+<!-- Abschluss -->
+<section class="close" id="zugang" aria-labelledby="zugang-title">
+  <div class="close-in">
+  <h2 id="zugang-title" class="display display-close">Bereit, wenn deine Küche es ist.</h2>
+  <p>GastroBoard startet bald im App Store. Bis dahin nehmen wir Küchen und Caterer in den Test auf. Schreib uns kurz, wer ihr seid und wie viele im Team arbeiten.</p>
+  <div class="actions">
+    <a class="btn btn-lg" href="mailto:info@gastroboard.net?subject=Fr%C3%BChzugang%20GastroBoard&amp;body=K%C3%BCche%20%2F%20Betrieb%3A%0AOrt%3A%0ATeamgr%C3%B6%C3%9Fe%3A%0AiPhone%20oder%20iPad%3A">Frühzugang anfragen</a>
+    <span class="store-soon store-soon-dark">Bald im App Store</span>
+  </div>
+  <p class="close-mail">oder direkt an <a href="mailto:info@gastroboard.net">info@gastroboard.net</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-mark">GastroBoard</p>
+    <nav aria-label="Rechtliches">
+      <a href="/kontakt/">Kontakt</a>
+      <a href="/impressum/">Impressum</a>
+      <a href="/datenschutz/">Datenschutz</a>
+      <a href="/agb/">AGB</a>
+      <a href="/cookies/">Cookies</a>
+    </nav>
+    <p class="foot-small">© <span id="yr">2026</span> Jonathan Kalkreuth · Leipzig. Apple, iPhone, iPad und App Store sind Marken der Apple Inc.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>
